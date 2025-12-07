@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelBloom</title>
+</head>
+<body>
+<nav style="display: flex; align-items: center; justify-content: space-between; padding: 15px; background-color: #1e90ff;">
+    <div style="font-size: 24px; font-weight: bold; color: white;">TravelBloom</div>
+    <div>
+        <a href="travel_recommendation.html" style="color: white; margin-right: 20px; text-decoration: none;">Home</a>
+        <a href="about.html" style="color: white; margin-right: 20px; text-decoration: none;">About Us</a>
+        <a href="contact.html" style="color: white; margin-right: 20px; text-decoration: none;">Contact Us</a>
+    </div>
+    <div>
+        <input type="text" id="searchInput" placeholder="Search destinations..." style="padding: 5px; width: 200px;">
+        <button onclick="search()" style="padding: 5px 10px;">Search</button>
+        <button onclick="resetResults()" style="padding: 5px 10px; margin-left: 5px;">Reset</button>
+    </div>
+</nav>
+
+<style>
+    .hero {
+        background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 100vh;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 50px;
+    }
+    .hero h1 {
+        font-size: 60px;
+        margin: 0;
+        font-weight: bold;
+        text-shadow: 2px 2px 5px black;
+    }
+    .hero p {
+        font-size: 22px;
+        max-width: 600px;
+        margin-top: 15px;
+        text-shadow: 1px 1px 4px black;
+    }
+    .hero button {
+        margin-top: 25px;
+        padding: 12px 25px;
+        border: none;
+        font-size: 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        background-color: #ffcc00;
+        color: black;
+        font-weight: bold;
+    }
+    .social-icons {
+        margin-top: 30px;
+    }
+    .social-icons img {
+        width: 40px;
+        margin-right: 15px;
+        cursor: pointer;
+        filter: drop-shadow(2px 2px 5px black);
+    }
+</style>
+
+<section class="hero">
+    <h1>Explore the World with TravelBloom</h1>
+    <p>Discover breathtaking destinations, immerse yourself in diverse cultures, and unlock hidden gems around the globe. Your next adventure starts here.</p>
+    <button>Book Now</button>
+    <div class="social-icons">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384063.png" alt="Facebook">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="Instagram">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384014.png" alt="Twitter">
+        <img src="https://cdn-icons-png.flaticon.com/512/1384/1384049.png" alt="YouTube">
+    </div>
+</section>
+
+<div id="results" style="display:flex; flex-wrap:wrap; padding:20px;"></div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
